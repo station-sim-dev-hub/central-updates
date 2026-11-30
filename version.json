@@ -1,7 +1,7 @@
 {
- "versionCode": 26,
- "versionName": "0.26",
- "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/central-updates/main/CentralBlind-0.26.apk",
- "sha256": "fd71a8dca917f713c42c74af6651b0e713c3ec6b17f36961b4b50682787bd1f2",
- "notes": "إضافات جديدة: قسم التجميع، تجمّع فيه أجهزة بنفسك خطوة بخطوة وتسميها وتبيعها وتعلن عنها. عجلة الحظ بأصوات جديدة. الحفّار بصوت جديد، وتشغّله بضغطة مطولة على زر انطلاق في السيارة، ضغطة لكل حفرة. صوت جديد لاختبار الميكروفون. صوت إلكتروني لتحميل الألعاب. أسعار الزبائن زادت 10%، وتقدر تسدد الديون من الدولة من البنك، وإضافة اسم المبدع tosha73 في الشكر. انقر هنا للتحديث."
+ "versionCode": 27,
+ "versionName": "0.27",
+ "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/central-updates/main/CentralBlind-0.27.apk",
+ "sha256": "e1e7dcaa5168c1bf95626edef8ee7e1953ede42496139396a08aec89b0ecf95d",
+ "notes": "تم تصليح الخطأ في العملات. الرصيد رجع يزيد وينقص طبيعي."
 }
