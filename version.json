@@ -1,7 +1,7 @@
 {
- "versionCode": 27,
- "versionName": "0.27",
- "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/central-updates/main/CentralBlind-0.27.apk",
- "sha256": "e1e7dcaa5168c1bf95626edef8ee7e1953ede42496139396a08aec89b0ecf95d",
- "notes": "تم تصليح الخطأ في العملات. الرصيد رجع يزيد وينقص طبيعي."
+ "versionCode": 28,
+ "versionName": "0.28",
+ "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/central-updates/main/CentralBlind-0.28.apk",
+ "sha256": "9a38c7fb604f98709032e75efc81ea87b5492bdebf51ada8ad9e0ab4d34e9973",
+ "notes": "تم تصليح الخطأ في العملات، وتم إضافة جهاز جديد للإصلاح وللبيع."
 }
