@@ -1,7 +1,7 @@
 {
- "versionCode": 28,
- "versionName": "0.28",
- "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/central-updates/main/CentralBlind-0.28.apk",
- "sha256": "9a38c7fb604f98709032e75efc81ea87b5492bdebf51ada8ad9e0ab4d34e9973",
- "notes": "تم تصليح الخطأ في العملات، وتم إضافة جهاز جديد للإصلاح وللبيع."
+ "versionCode": 29,
+ "versionName": "0.29",
+ "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/central-updates/main/CentralBlind-0.29.apk",
+ "sha256": "373ffb1902c282534a3d41a821b682e92e1ea76cd0a304141d77f69b96c98027",
+ "notes": "تم إضافة أجهزة جديدة للإصلاح وللبيع: بصمة الحضور، السنترال التليفوني، السويتش، الإنتركم، والطابعة. وتم إضافة مخزن للموديلات في قسم التجميع، وعربية الشحن بتوصل فورًا، وتم تصليح صوت الشراء."
 }
